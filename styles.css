@@ -122,6 +122,12 @@ h3 {
   font-size: 1.15rem;
 }
 
+.disclaimer {
+  margin: 0.9rem 0 0;
+  color: #d5e2f2;
+  font-size: 0.98rem;
+}
+
 .lede {
   margin: 1rem 0 0;
   color: #d5e2f2;
@@ -396,7 +402,11 @@ button {
 }
 
 .site-footer p {
-  margin: 0;
+  margin: 0 0 0.45rem;
+}
+
+.site-footer p:last-child {
+  margin-bottom: 0;
 }
 
 @media (max-width: 860px) {
