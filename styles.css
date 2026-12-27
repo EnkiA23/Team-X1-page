@@ -59,12 +59,28 @@ a {
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
   color: var(--title);
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1rem;
   letter-spacing: 0.04em;
   text-decoration: none;
   text-transform: uppercase;
+}
+
+.brand-logo {
+  display: block;
+  height: 2.05rem;
+  width: auto;
+}
+
+.hero-logo {
+  display: block;
+  height: 4.4rem;
+  width: auto;
+  margin: 0 0 1rem;
 }
 
 nav {
