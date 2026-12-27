@@ -203,7 +203,10 @@ h3 {
   list-style: none;
 }
 
-.member-grid,
+.member-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
 .project-grid,
 .video-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -220,28 +223,46 @@ h3 {
 
 .member-card {
   display: grid;
-  gap: 0.35rem;
+  justify-items: center;
+  gap: 0.7rem;
+  text-align: center;
 }
 
-.member-card span:last-child,
+.member-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 6.4rem;
+  height: 6.4rem;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.member-circle:hover,
+.member-circle:focus-visible {
+  border-color: var(--accent);
+}
+
+.member-initials {
+  font-size: 1.15rem;
+  letter-spacing: 0.08em;
+}
+
+.member-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
 .partner-card span,
 .muted,
 .caption {
   color: var(--muted);
-}
-
-.avatar {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 2.6rem;
-  height: 2.6rem;
-  margin-bottom: 0.35rem;
-  border: 1px solid var(--line);
-  background: var(--ink);
-  color: var(--accent);
-  font-size: 0.82rem;
-  letter-spacing: 0.06em;
 }
 
 .award-rank {
@@ -382,6 +403,14 @@ button {
   .member-grid,
   .award-grid,
   .partner-grid,
+  .project-grid,
+  .video-grid,
+  .contact-layout,
+  .hero-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .award-grid,
   .project-grid,
   .video-grid,
   .contact-layout,
